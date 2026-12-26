@@ -1,6 +1,6 @@
 # Hi, I'm Shabil
 
-I'm an engineer. I engineer and build solutions to fix my day-to-day issues.
+I'm an engineer. I design and build solutions.
 
 ### Frontend
 
